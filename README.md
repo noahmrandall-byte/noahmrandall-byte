@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Noah 👋
 
-<!--
-**noahmrandall-byte/noahmrandall-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student at FAMU, focused on **offensive AI security** —
+LLM & agent red teaming, prompt injection, and AI application security.
 
-Here are some ideas to get you started:
+🔭 **Currently building:** a from-scratch transformer + a security-lens
+breakdown of why LLMs are exploitable.
+🌱 **Learning:** adversarial ML, indirect prompt injection, the MCP attack surface.
+🎯 **Goal:** find real bugs in production AI systems and build tooling that
+helps others do the same.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Focus areas
+- Prompt injection (direct & indirect) and jailbreak methodology
+- Agentic / tool-use exploitation, RAG security
+- Adversarial ML fundamentals
+
+### Selected work
+> _Pinned repos below — updated as I ship._
+
+📫 Reach me: noahmrandall@gmail.com
